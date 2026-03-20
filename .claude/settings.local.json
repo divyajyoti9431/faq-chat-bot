@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__Claude_Preview__preview_start",
+      "Bash(ls -la C:/Python*/python.exe)",
+      "Bash(where gh.exe)",
+      "Bash(conda --version)",
+      "Bash(dir \"C:\\\\Users\\\\divya\\\\Python Bot\")",
+      "Bash(conda run:*)",
+      "Bash(cmd /c \"where conda 2>nul || echo NOT_FOUND\")",
+      "Bash(powershell -ExecutionPolicy Bypass -Command \":*)",
+      "Bash(cmd /c \"C:\\\\Users\\\\divya\\\\miniconda3\\\\Scripts\\\\conda.exe --version 2>&1\")"
+    ]
+  }
+}

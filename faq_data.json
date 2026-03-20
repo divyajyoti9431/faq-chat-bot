@@ -1,0 +1,202 @@
+[
+  {
+    "question": "What are your business hours?",
+    "answer": "We are open Monday through Friday, 9 AM to 6 PM EST. On weekends, we operate limited support hours from 10 AM to 2 PM EST."
+  },
+  {
+    "question": "How can I contact customer support?",
+    "answer": "You can reach our customer support team via email at support@company.com, by phone at 1-800-555-0123, or through live chat on our website during business hours."
+  },
+  {
+    "question": "What is your return policy?",
+    "answer": "We offer a 30-day return policy for all unused items in their original packaging. To initiate a return, please contact our support team with your order number."
+  },
+  {
+    "question": "How long does shipping take?",
+    "answer": "Standard shipping takes 5-7 business days. Expedited shipping takes 2-3 business days. Overnight shipping is available for orders placed before 2 PM EST."
+  },
+  {
+    "question": "Do you offer free shipping?",
+    "answer": "Yes, we offer free standard shipping on all orders over $50. Orders below $50 have a flat shipping fee of $5.99."
+  },
+  {
+    "question": "How do I track my order?",
+    "answer": "Once your order ships, you will receive a confirmation email with a tracking number. You can use this number on our website or the carrier's website to track your package in real time."
+  },
+  {
+    "question": "Can I change or cancel my order?",
+    "answer": "Orders can be changed or cancelled within 1 hour of placement. After that, the order enters processing and cannot be modified. Please contact support immediately if you need to make changes."
+  },
+  {
+    "question": "What payment methods do you accept?",
+    "answer": "We accept all major credit cards (Visa, MasterCard, American Express, Discover), PayPal, Apple Pay, Google Pay, and bank transfers for orders over $500."
+  },
+  {
+    "question": "Is my payment information secure?",
+    "answer": "Yes, all transactions are secured with 256-bit SSL encryption. We are PCI DSS compliant and never store your full card details on our servers."
+  },
+  {
+    "question": "Do you offer discounts or promo codes?",
+    "answer": "Yes! We run regular promotions. Sign up for our newsletter to receive a 10% discount on your first order and be notified of future sales and promo codes."
+  },
+  {
+    "question": "How do I apply a promo code?",
+    "answer": "Enter your promo code in the 'Coupon Code' field at checkout and click 'Apply'. The discount will be reflected in your order total before you confirm payment."
+  },
+  {
+    "question": "Do you ship internationally?",
+    "answer": "Yes, we ship to over 50 countries worldwide. International shipping typically takes 10-15 business days. Additional customs duties or import taxes may apply depending on your country."
+  },
+  {
+    "question": "What happens if my item arrives damaged?",
+    "answer": "If your item arrives damaged, please take photos and contact our support team within 48 hours of delivery. We will arrange a free replacement or full refund at your discretion."
+  },
+  {
+    "question": "How do I create an account?",
+    "answer": "Click 'Sign Up' on our homepage, enter your email and create a password. You can also register with your Google or Facebook account for faster access."
+  },
+  {
+    "question": "I forgot my password. How do I reset it?",
+    "answer": "Click 'Forgot Password' on the login page, enter your email address, and we'll send you a reset link within a few minutes. Check your spam folder if you don't see it."
+  },
+  {
+    "question": "Can I use the site without creating an account?",
+    "answer": "Yes, you can browse and purchase as a guest. However, creating an account lets you track orders, save your address, and view purchase history."
+  },
+  {
+    "question": "How do I update my account information?",
+    "answer": "Log in to your account, go to 'Account Settings', and click 'Edit Profile'. You can update your name, email, phone number, and shipping address there."
+  },
+  {
+    "question": "Do you have a loyalty or rewards program?",
+    "answer": "Yes! Our Rewards Program lets you earn 1 point for every $1 spent. Points can be redeemed for discounts. You also earn bonus points on your birthday and for referrals."
+  },
+  {
+    "question": "How do I redeem my reward points?",
+    "answer": "At checkout, you'll see an option to apply your reward points. 100 points = $1 off your order. Points never expire as long as your account remains active."
+  },
+  {
+    "question": "What is your warranty policy?",
+    "answer": "All products come with a 1-year manufacturer warranty covering defects in materials and workmanship. Extended warranties of 2 or 3 years are available for purchase."
+  },
+  {
+    "question": "How do I file a warranty claim?",
+    "answer": "Contact our support team with your order number, a description of the defect, and photos if applicable. Warranty claims are typically processed within 3-5 business days."
+  },
+  {
+    "question": "Do you offer bulk or wholesale pricing?",
+    "answer": "Yes, we offer bulk discounts for orders of 10+ units. Please contact our sales team at sales@company.com for a custom quote and volume pricing details."
+  },
+  {
+    "question": "Can I get an invoice for my purchase?",
+    "answer": "Yes, a PDF invoice is automatically sent to your email after purchase. You can also download invoices from your account under 'Order History'."
+  },
+  {
+    "question": "What if an item is out of stock?",
+    "answer": "You can click 'Notify Me' on any out-of-stock product page to receive an email alert when it's back in stock. Most items are restocked within 1-2 weeks."
+  },
+  {
+    "question": "Do you offer gift wrapping?",
+    "answer": "Yes, we offer gift wrapping for $4.99 per item. You can add a personalized message card as well. Select this option during checkout before completing your order."
+  },
+  {
+    "question": "Can I send a purchase as a gift directly to someone else?",
+    "answer": "Absolutely! Simply enter the recipient's address as the shipping address during checkout. You can also include a gift message and opt for gift wrapping."
+  },
+  {
+    "question": "Do you have a physical store?",
+    "answer": "We currently operate as an online-only store. However, we do have a flagship showroom in New York City at 123 Commerce Ave. Visit by appointment only."
+  },
+  {
+    "question": "How do I subscribe to your newsletter?",
+    "answer": "Scroll to the bottom of our homepage and enter your email in the newsletter signup box. You'll receive a 10% welcome discount along with weekly updates on new products and sales."
+  },
+  {
+    "question": "How do I unsubscribe from marketing emails?",
+    "answer": "Click 'Unsubscribe' at the bottom of any marketing email, or go to Account Settings > Email Preferences and toggle off promotional emails."
+  },
+  {
+    "question": "What is your privacy policy?",
+    "answer": "We take privacy seriously and never sell your data to third parties. Your information is used only to process orders and improve your shopping experience. Full policy is available at company.com/privacy."
+  },
+  {
+    "question": "How do you handle my personal data?",
+    "answer": "We collect only the data necessary to fulfill your orders. All data is stored securely on encrypted servers. You can request a copy or deletion of your data by contacting privacy@company.com."
+  },
+  {
+    "question": "Can I return a digital or downloadable product?",
+    "answer": "Digital products are generally non-refundable once downloaded. If you experience a technical issue preventing access, contact support within 7 days and we'll resolve it or issue a refund."
+  },
+  {
+    "question": "Do you offer student or non-profit discounts?",
+    "answer": "Yes! We offer 15% discounts for verified students and 20% for registered non-profits. Please email discounts@company.com with proof of eligibility to receive your code."
+  },
+  {
+    "question": "What should I do if I receive the wrong item?",
+    "answer": "We apologize for the inconvenience! Contact our support team within 48 hours with your order number and a photo of the incorrect item. We'll ship the correct item at no additional charge."
+  },
+  {
+    "question": "How do I leave a product review?",
+    "answer": "After your purchase, you'll receive an email prompting you to leave a review. You can also navigate to the product page and click 'Write a Review' while logged into your account."
+  },
+  {
+    "question": "Are your products eco-friendly or sustainable?",
+    "answer": "We are committed to sustainability. Over 60% of our products use recycled or sustainably sourced materials. All our packaging is 100% recyclable or compostable."
+  },
+  {
+    "question": "Do you have an affiliate or referral program?",
+    "answer": "Yes! Our referral program gives you $10 store credit for each friend who makes their first purchase using your unique referral link. Find your link in Account Settings > Referrals."
+  },
+  {
+    "question": "How long does it take to process a refund?",
+    "answer": "Once we receive and inspect the returned item, refunds are processed within 2-3 business days. It may take an additional 5-7 business days for the amount to appear on your statement."
+  },
+  {
+    "question": "Can I exchange an item instead of returning it?",
+    "answer": "Yes, exchanges are available for a different size or color of the same product. Contact support with your order number and the details of what you'd like to exchange it for."
+  },
+  {
+    "question": "Do you price match?",
+    "answer": "We offer price matching for identical products sold by authorized retailers. Submit a price match request through our website with a link to the competitor's listing."
+  },
+  {
+    "question": "What happens if my package is lost in transit?",
+    "answer": "If your package shows no movement for more than 5 business days, contact us. We will file a claim with the carrier and either reship your order or issue a full refund."
+  },
+  {
+    "question": "How do I become a reseller?",
+    "answer": "Interested resellers can apply through our Partner Portal at company.com/resellers. Our partnerships team will review your application and respond within 3-5 business days."
+  },
+  {
+    "question": "Do you offer installation or setup services?",
+    "answer": "For select products, we offer professional installation services at an additional cost. Check the product page for availability or contact support to inquire."
+  },
+  {
+    "question": "What browsers and devices does your website support?",
+    "answer": "Our website works on all modern browsers (Chrome, Firefox, Safari, Edge) and is fully optimized for desktop, tablet, and mobile devices."
+  },
+  {
+    "question": "How do I report a bug or issue on your website?",
+    "answer": "Report website issues by emailing webmaster@company.com or using the 'Feedback' button on the bottom right of any page. Screenshots are helpful."
+  },
+  {
+    "question": "Can I save items to a wishlist?",
+    "answer": "Yes! Click the heart icon on any product page to add it to your Wishlist. You can view and share your Wishlist from your account dashboard."
+  },
+  {
+    "question": "Do you offer product customization?",
+    "answer": "Select products support custom engraving, embroidery, or printing. Look for the 'Customize' option on eligible product pages. Lead time for custom orders is 5-7 business days."
+  },
+  {
+    "question": "Is there a minimum order amount?",
+    "answer": "There is no minimum order amount for domestic orders. For international orders, a minimum of $25 applies to cover shipping and handling costs."
+  },
+  {
+    "question": "How do I close or delete my account?",
+    "answer": "To delete your account, go to Account Settings > Privacy > Delete Account. Note that this action is permanent and all your data and order history will be removed."
+  },
+  {
+    "question": "Do you have a mobile app?",
+    "answer": "Yes! Our app is available for free on iOS (App Store) and Android (Google Play). The app offers exclusive app-only deals, faster checkout, and order tracking notifications."
+  }
+]

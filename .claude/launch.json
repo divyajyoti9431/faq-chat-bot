@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "faq-chatbot",
+      "runtimeExecutable": "C:/Users/divya/AppData/Local/Programs/Python/Python311/python.exe",
+      "runtimeArgs": ["start_server.py"],
+      "port": 8000
+    }
+  ]
+}
